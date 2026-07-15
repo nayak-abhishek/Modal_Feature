@@ -1,0 +1,40 @@
+
+.Modal-Wrapper {
+
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    top: 0px;
+    background-color: rgb(189, 189, 189, 0.6);
+}
+
+.Modal {
+
+    height: 9rem;
+    width: 15rem;
+    padding: 5px;
+    border: 2px solid black;
+    position: fixed;
+    top: 50%;
+    left: 47%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    color: black;
+    border-radius: 15px;
+}
+
+.accept-btn {
+
+    color: black;
+    background-color: white;
+    border-radius: 5px;
+    padding: 2px;
+}
+
+.accept-btn:hover {
+
+    color: white;
+    background-color: black;
+    padding: 5px;
+}
